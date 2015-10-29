@@ -1,19 +1,19 @@
 Welcome to the Lynx wiki!
 
-## Data-Modeling
+## Data-Modeling ##
 
 
-### Person
+### Person ###
 
 * F-name
 * L-name(s)
 * Picture
 * Major
 * Skills
-* Description
+* Bio
 
 
-### Project
+### Position ###
 
 * Title
 * F-name
@@ -21,5 +21,13 @@ Welcome to the Lynx wiki!
 * L-name(s)
 * Amount
 * Skills
-* Proposal
+* Description
+* Project
 
+### Project ###
+
+* Title
+* Proposal/Description
+* Picture
+* People
+* Position(s)
