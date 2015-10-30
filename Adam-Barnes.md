@@ -1,6 +1,6 @@
 # Persona
 
-## F-Name: Adam L-Name: Barnes
+## Name: Adam Barnes
 
 ### Major: Theatre
 
