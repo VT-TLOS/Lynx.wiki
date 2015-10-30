@@ -54,3 +54,7 @@ Playing basketball with my teammates who are all graduate students. This consist
 References
 
 Available upon request.
+
+## Why Lynx?
+
+James is interested in using Lynx because James is interested in working on some relevant work and gaining knowledge.
