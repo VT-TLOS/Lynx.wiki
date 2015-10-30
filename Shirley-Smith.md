@@ -2,27 +2,27 @@
 
 ## Name: Shirley Smith
 
-### Major: 
+### Major: English
 
-### Affiliation: Undergraduate
+### Affiliation: Graduate
 
 ![](https://avatars0.githubusercontent.com/u/7817086?v=3&s=460)
 
-#### Skills: Acting, Painting, Music, Dancing, Singing
+#### Skills: Reading, Writing, Poetry, Haikus, Public Speaking
 
 ### Description: 
-Adam Barnes
+Shirley Smith
 
 Blacksburg, VA 24060
 
 
 (540) 555-5555
-adambarnes@vt.edu
+shirleysmith@vt.edu
 
 Education
 
 Virginia Polytechnic Institution and State University, Blacksburg VA
-BS in Visual Arts
+MS in English
 
 ### Description: 
 Section 1.10.32 of "de Finibus Bonorum et Malorum", written by Cicero in 45 BC
@@ -37,4 +37,4 @@ Section 1.10.33 of "de Finibus Bonorum et Malorum", written by Cicero in 45 BC
 
 ## Why Lynx?
 
-Adam Barnes is interested in Lynx because he is interested in finding some art people at Virginia Tech (primarily engineering university).
+Shirley Smith is interested in Lynx because he is interested in finding some English people at Virginia Tech (primarily engineering university).
